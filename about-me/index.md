@@ -7,6 +7,7 @@
 ---
 
 ## Introduction
+<img src="../sonam.png" alt="Sonam" width="480">
 
 I am a curious and enthusiastic student with a passion for exploring ideas, experimenting with technology and turning imagination into something tangible.
 
