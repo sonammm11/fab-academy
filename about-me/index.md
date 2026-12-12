@@ -1,11 +1,40 @@
 # About Me
 
-Hello! I am a curious and enthusiastic student with a passion for exploring ideas, experimenting with technology and turning imagination into something tangible.
+**Hello, I'm Sonam.**
 
-I enjoy reading books, listening to music, exploring new ideas and writing. I am particularly interested in learning how electronics work and how to actually build them.
-I enjoy exploring possibilities, learning through trial and error, and transforming ideas into tangible creations.
+*A learner interested in creativity, technology and making.*
 
-Through Fab Academy, I hope to develop my technical skills, explore digital fabrication, understand how things work and gain the confidence to bring my ideas to life.
+---
 
-I am excited to document my learning journey, experiments, challenges and creations along the way!
+## Introduction
+
+I am a curious and enthusiastic student with a passion for exploring ideas, experimenting with technology and turning imagination into something tangible.
+
+I enjoy reading books, listening to music, exploring new ideas and writing. I am particularly interested in understanding how electronics work and discovering how I can bring my own ideas to life.
+
+## My Interests
+
+- Electronics and technology
+- Creative problem-solving
+- Art and design
+- Experimentation and innovation
+
+## Why Fab Academy?
+
+I see Fab Academy as an opportunity to learn new things, collaborate with others and build certain skill sets that will help me in the future
+## My Goals
+
+- Learn about electronics and programming.
+- Explore digital fabrication tools.
+- Develop and build my own projects.
+- Experiment with different materials and technologies.
+- Learn through making, testing and improving.
+
+## My Journey
+
+This website will document my learning journey, including my ideas, experiments, challenges, discoveries and projects.
+
+
+
+---
 
