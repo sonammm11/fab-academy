@@ -4,49 +4,57 @@ These are collection of ideas, experiments, creations exploring and a journey of
 
 This section documents my journey from initial concepts to physical prototypes, including the research, design decisions, experiments and challenges along the way.
 
-## Project 01 — 
+## Project 01 — Predefined-Message Wireless Communicator
 
-**A wireless communication device for students.**
+*A compact wireless device for exchanging short, predefined messages between students.*
 
-— School Communication Device
+| Project snapshot | |
+|---|---|
+| **Focus** | Electronics, wireless communication, user interfaces, and product design |
+| **Status** | Concept and early development |
+| **Intended setting** | School, where device use and network access are permitted |
+| **Core idea** | Two connected devices exchange selected messages over a Wi-Fi network |
 
 ### Overview
 
-A small, portable electronic device designed to make communication between friends at school simple, quick and interactive.
+A small, portable electronic device designed to make communication between friends at school simple, quick, and interactive.
 
-The idea is to create a pair of connected devices that communicate through the school's Wi-Fi network. Instead of allowing users to type their own messages, the device will offer a selection of predefined conversational messages such as "Hello", "See you", "Good luck" and "Bye".
+The idea is to create a pair of connected devices that exchange short messages over a Wi-Fi network, with the school network as the intended setting where permission and network access allow. Instead of typing their own messages, users choose from predefined conversational messages such as “Hello,” “See you,” “Good luck,” and “Bye.” A message selected on one device is sent to another connected device and shown on its small display.
 
-Users can select a message on one device and send it to another connected device, where it will be displayed.
+### The Problem
+
+Students can have trouble communicating efficiently at school without using unauthorized devices. The project explores whether a simple, dedicated device could offer a more appropriate way to exchange brief messages.
 
 ### The Concept
 
 The project explores how a simple electronic device can create opportunities for everyday interaction without relying on lengthy text conversations.
 
-By limiting communication to short, predefined messages, the device aims to make interactions straightforward while keeping the experience playful and accessible.
-This also ensures that students can communicate with their friends without having to carry around prohibited devices in school premises. 
-This helps solve the problem of not being able to communicate properly and makes communication between students more convient.
+By limiting communication to short, predefined messages, the device aims to make interactions straightforward while keeping the experience playful and accessible. The aim is to offer a simple, school-appropriate way to exchange brief messages without needing to carry a phone or use a messaging app during school hours.
 
 ### Key Features
 
-- Wireless communication through Wi-Fi.
-- Ability to send messages between connected devices.
-- A selection of predefined conversational messages.
+- Wireless communication over a Wi-Fi network, where device-to-device communication is permitted.
+- Ability to send predefined messages between connected devices.
+- A selection of short conversational messages.
 - A small display to show received messages.
 - Simple physical controls for selecting and sending messages.
 - A compact and portable design.
 
+### Design Consideration
+
+School Wi-Fi networks may prevent devices from communicating directly through client isolation. The project therefore treats network permission and device-to-device connectivity as requirements to test early. [tp-link](https://www.tp-link.com/us/blog/2586/what-is-ap-isolation-and-when-to-enable-it-/)
+
 ### My Goal
 
-I want to explore how electronics, programming and digital fabrication can come together to create a functional communication device.
+I want to explore how electronics, programming, and digital fabrication can come together to create a functional communication device.
 
-Through this project, I hope to learn about wireless communication, microcontrollers, user interfaces and physical product design.
+Through this project, I hope to learn about wireless communication, microcontrollers, user interfaces, and physical product design. I also want to understand how technical decisions are affected by real-world constraints such as network security and school rules.
 
 ### My Inspiration
 
-I got inspiration for this project idea when I saw that students are having trouble communicating efficiently in school premises without using unauthorized devices.
-When I was thinking of a solution for it, I came across people in the internet using a pager to send messages to others through radio frequency.
-I took inspiration from their concept and decided to use a different way of transmitting messages which is by using our school's WIFI to send messages to other devices.
+I got the inspiration for this project when I noticed that students can have trouble communicating efficiently at school without using unauthorized devices.
 
+While thinking about a solution, I came across pagers, which use radio frequencies to receive short messages. Traditional pagers are mainly one-way, although two-way pagers also exist . I was inspired by the idea of a simple, dedicated device for short messages, but I decided to explore Wi-Fi as a different way to connect the devices.
 # Project 02 — 3D-Printed Cassette MP3 Player
 
 ## Overview
