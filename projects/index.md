@@ -42,7 +42,45 @@ By limiting communication to short, predefined messages, the device aims to make
 
 ### Design Consideration
 
-School Wi-Fi networks may prevent devices from communicating directly through client isolation. The project therefore treats network permission and device-to-device connectivity as requirements to test early. [tp-link](https://www.tp-link.com/us/blog/2586/what-is-ap-isolation-and-when-to-enable-it-/)
+School Wi-Fi networks may prevent devices from communicating directly through client isolation. The project therefore treats network permission and device-to-device connectivity as requirements to test early.
+
+### Materials Needed
+Electronics
+
+2 × Wi-Fi-enabled microcontroller boards, such as ESP32 or ESP32-S3
+
+2 × small displays, such as 0.96-inch OLED or 1.8-inch LCD modules
+
+2 × sets of push buttons
+
+2 × rechargeable Li-Po batteries with charging and protection modules
+
+Breadboards or prototyping boards
+
+Jumper wires and connectors
+
+USB cables and power adapters
+
+Enclosure and fabrication
+
+3D-printed enclosure parts or laser-cut acrylic sheets
+
+PLA filament or acrylic sheet
+
+Small screws, standoffs, and fasteners
+
+Tools and testing
+
+Computer with Arduino IDE or PlatformIO
+
+Soldering iron and solder
+
+Multimeter
+
+Wire strippers and cutters
+
+Design Consideration
+School Wi-Fi networks may prevent devices from communicating directly through client isolation. The project therefore treats network permission and device-to-device connectivity as requirements to test early.
 
 ### My Goal
 
