@@ -211,6 +211,6 @@ I want to explore how digital fabrication, electronics, programming, and industr
 I am particularly interested in creating an interface that does more than simply display information, but also contributes to the identity and experience of the device.
 
 
-Cassette MP3 Player — Initial Design
+### Cassette MP3 Player — Initial Design
 
-
+![Cassette MP3 Player Sketch](./Cassette_sketch.png)
